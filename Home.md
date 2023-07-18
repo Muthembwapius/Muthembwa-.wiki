@@ -27,3 +27,29 @@ I will develop the frontend of the mobile app.
 Testing of the frontend
 After developing the frontend of the mobile app, I will test the project to see if it is functioning and how friendly it is to the users.
 
+PROJECT MANAGEMENT PLAN
+Download android studio that will assist in the success of the frontend development since android studio does not need one to purchase anything.
+
+PROJECT SCHEDULE
+Create a schedule that will help in the completion of the frontend project in time
+
+PROJECT FINANCIAL PLAN
+The project will cost a small amount to purchase premiums that will be used to better the frontend user experience.
+
+EXECUTION
+The codes that I will have used in android studio will be emulated by the emulator so as to bring out the frontend display and the design of the frontend
+
+PROJECTS RISKS AND ISSUES
+The code used might have errors leading to the emulator not emulating so as to display the design.
+The cost of the project might exceed more than expected which might be a challenge to the completion of the project.
+Some features that will be required might be missing in android studio
+
+PROJECT COMMUNICATION PLAN
+I will be updating my progress on the project as I continue developing it.
+
+PROJECT CONTROL
+The project controller is Mr Pius Muthembwa who will control the project to its success.
+Financial control.
+
+CONCLUSION
+We will do our best to make this project a success so as to provide the best user-friendly experience.
